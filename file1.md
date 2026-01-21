@@ -1,0 +1,1 @@
+i am the content of file1.
